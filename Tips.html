@@ -138,10 +138,15 @@ Der Befehl lautet <a href="Commands.html" class="link-normal">/dtrace</a> und ma
         nice aus. Zudem kann man das Fenster auf den Desktop legen und zb. dann 
         OnTop setzen. So hat man das Infofenster immer auf dem Bildschirm. <br />
         <br />
-        Sollte das Script mal nicht mehr funktionieren wie gewohnt (was in der Regel ohne eigenes zutun nicht vorkommt), kann man versuchen im Kontextmenü d-tool&gt;script&gt;loading&gt;reload  (init+maintain) ausführen. Dann wird das Script neu  initialisiert und in der Regel startet es dann wieder normal. Vor allem nachdem man Dateien hin und hergeschoben hat kann das vorkommen.<br />
+        Sollte das Script mal nicht mehr funktionieren wie gewohnt (was in der Regel ohne eigenes zutun nicht vorkommt), kann man versuchen im Kontextmenü d-tool&gt;script&gt;loading&gt;reload  (init+maintain) ausführen. Dann wird das Script neu  initialisiert und in der Regel startet es dann wieder normal. Vor allem nachdem man Dateien hin und hergeschoben hat kann das vorkommen. <br />
+        Doch vorher kann man folgenes Probieren. Seitdem vieles über Hash Tabellen im RAM abläuft, kann auch dort ein Fehler sein, also kann der Befehl /dtrld ebenfalls die Lösung des Problems sein. Der Befehl wird bei Reload ebenfalls ausgeführt, das nur nebenbei.<br />
+        <br />
+        Für bessere Performance sollte man die mIRC Fenster, sofern man sie nicht braucht, minimieren, sodass die Grafik nicht gerendert werden muss.<br />
+        Ab 10 Sites empfiehlt es sich ein 2tes mIRC auf zu machen, quasi einen Klon.
+        Denn mIRC kann kein Multithreading und stößt aufgrund der Kernarchitektur bei zu vielen Kernen natürlich an seine Grenzen.<br />
         <br />
         <br />
-    </p>
+      </p>
     <p class="normalschrift">&nbsp;</p></td>
     <td width="226">&nbsp;</td>
   </tr>
